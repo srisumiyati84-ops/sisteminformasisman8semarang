@@ -1,4 +1,3 @@
-# sisteminformasisman8semarang
 <!DOCTYPE html>
 <html lang="id">
 <head>
