@@ -1,5 +1,4 @@
-#sisteminformasisman8semarang
-<!DOCTYPE html>
+#sisteminformasisman8semarang<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
